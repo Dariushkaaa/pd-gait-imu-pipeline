@@ -71,18 +71,17 @@ USER_OUT_DIR = ""     # необязательно: папка для резул
 
 ```text
 <BASE_PATH>/
-└── [DHA_1]/                              # необязательная подпапка
-    └── <GROUP>/                          # HEALTHY или PD
-        └── <r>/                          # r0 или r1 (сессия)
-            ├── Data/
-            │   └── <Device>_<PatientID>_<r>_<timestamp>/
-            │       ├── AccelerometerUncalibrated.csv
-            │       └── Gyroscope.csv
-            └── results/
-                └── json_data/            # необязательно: готовая разметка
-                    ├── <Device>_<PatientID>_<r>_segments.json
-                    ├── <Device>_<PatientID>_<r>_predicted_timestamps.json
-                    └── <Device>_<PatientID>_<r>_holdout_timestamps.json
+└──<GROUP>/                          # HEALTHY или PD
+    └── <r>/                          # r0 или r1 (сессия)
+        ├── Data/
+        │   └── <Device>_<PatientID>_<r>_<timestamp>/
+        │       ├── AccelerometerUncalibrated.csv
+        │       └── Gyroscope.csv
+        └── results/
+            └── json_data/            # необязательно: готовая разметка
+                ├── <Device>_<PatientID>_<r>_segments.json
+                ├── <Device>_<PatientID>_<r>_predicted_timestamps.json
+                └── <Device>_<PatientID>_<r>_holdout_timestamps.json
 ```
 
 Требования к файлам:
