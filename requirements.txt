@@ -1,0 +1,19 @@
+# Ноутбуки 01-03 (предобработка и признаки)
+numpy
+pandas
+scipy
+matplotlib
+openpyxl
+
+# Ноутбук 04 (классификация; на Kaggle большинство пакетов уже установлено)
+scikit-learn
+joblib
+seaborn
+optuna
+shap
+
+# Запуск ноутбуков
+jupyterlab
+
+# Необязательно: AutoML в ноутбуке 04 (RUN_AUTOML = True)
+# mljar-supervised
